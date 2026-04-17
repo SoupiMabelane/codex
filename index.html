@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flowrithm | Smarter Workflow Automation</title>
+    <style>
+      :root {
+        --bg: #f5f8ff;
+        --surface: #ffffff;
+        --text: #172033;
+        --muted: #4f5d78;
+        --accent: #4f6cff;
+        --accent-hover: #3f58d4;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: Inter, "Segoe UI", Roboto, sans-serif;
+        color: var(--text);
+        background: radial-gradient(circle at 20% 0%, #e7ecff 0%, var(--bg) 45%, #eef2ff 100%);
+        display: grid;
+        place-items: center;
+        padding: 1.5rem;
+      }
+
+      .card {
+        width: min(700px, 100%);
+        background: var(--surface);
+        border-radius: 20px;
+        padding: clamp(1.75rem, 3vw, 3rem);
+        box-shadow: 0 20px 60px rgba(20, 36, 76, 0.12);
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2rem, 5vw, 3rem);
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+      }
+
+      p {
+        margin: 1rem auto 2rem;
+        max-width: 52ch;
+        color: var(--muted);
+        font-size: 1.05rem;
+        line-height: 1.6;
+      }
+
+      .button {
+        display: inline-block;
+        padding: 0.9rem 1.6rem;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        transition: background 0.2s ease, transform 0.2s ease;
+      }
+
+      .button:hover {
+        background: var(--accent-hover);
+        transform: translateY(-1px);
+      }
+
+      .button:focus-visible {
+        outline: 3px solid #bac7ff;
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Automate busywork and let your team move faster with Flowrithm.</h1>
+      <p>
+        Flowrithm helps operations teams design repeatable workflows, connect tools in minutes,
+        and track performance in one clear dashboard.
+      </p>
+      <a class="button" href="#">Book a Demo</a>
+    </main>
+  </body>
+</html>
